@@ -1,0 +1,12 @@
+# Backup archives produced by the script
+ableton12-backup-*.zip
+*.zip
+
+# macOS
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
